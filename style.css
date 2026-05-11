@@ -146,3 +146,19 @@ h3 {
     transform: rotate(360deg);
   }
 }
+form {
+  display: grid;
+  gap: 14px;
+  max-width: 420px;
+}
+
+input, select {
+  padding: 14px;
+  font-size: 18px;
+  border: 2px solid #111;
+  border-radius: 10px;
+}
+
+label {
+  font-weight: 700;
+}

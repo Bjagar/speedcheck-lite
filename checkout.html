@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeedCheck Lite</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">Über uns</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <a href="lizenz.html">Lizenz</a>
+    <a href="impressum.html">Impressum</a>
+</nav>
+<main>
+
+    <h1>Mock-Checkout</h1>
+    <section class="shop-card">
+        <h2>SpeedCheck Lite Pro</h2>
+        <p>Einmalige Lizenz für erweiterte Analysefunktionen.</p>
+        <p class="price">9,99 €</p>
+        <form>
+            <label for="email">E-Mail-Adresse</label>
+            <input id="email" name="email" type="email" required>
+            <label for="payment">Zahlungsart</label>
+            <select id="payment" name="payment">
+                <option>Kreditkarte</option>
+                <option>PayPal</option>
+                <option>SEPA-Überweisung</option>
+            </select>
+            <button type="button" id="buyButton">Kauf simulieren</button>
+        </form>
+        <p id="checkoutResult" aria-live="polite"></p>
+    </section>
+</main>
+<script>
+    const buyButton = document.getElementById("buyButton");
+    const checkoutResult = document.getElementById("checkoutResult");
+    buyButton.addEventListener("click", () => {
+        checkoutResult.textContent = "Vielen Dank. Der Kauf wurde erfolgreich simuliert. Es wurden keine echten Zahlungsdaten verarbeitet.";
+    });
+</script>
+</body>
+</html>
